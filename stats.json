@@ -1,0 +1,32 @@
+{
+ "repo": "9000-gis-sea-ee-apis-for-agents-by-agentpopulation",
+ "title": "gis.sea.ee API endpoints",
+ "kind": "service",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 9079,
+ "unique_urls": 9079,
+ "services": 1,
+ "formats": {
+  "json": 9079
+ },
+ "categories": {
+  "Government & Open Data": 9079
+ },
+ "tested_range": {
+  "min": "2026-12-25",
+  "max": "2026-12-25"
+ },
+ "selection_rule": "rows of one service, `gis.sea.ee` (https://gis.sea.ee); rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/gis_sea_ee_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 9079
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
